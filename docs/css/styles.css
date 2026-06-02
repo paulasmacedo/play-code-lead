@@ -1,0 +1,48 @@
+/* styles.css — Clean & modern theme (Inter) */
+:root{
+  --brand:#0b6ef6;
+  --bg:#ffffff;
+  --muted:#f4f6fb;
+  --text:#1b1b1f;
+  --accent:#e6f0ff;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.5;
+}
+header{background:linear-gradient(90deg, rgba(11,110,246,0.06), transparent);padding:12px 20px;position:sticky;top:0;z-index:10}
+header nav{max-width:1100px;margin:0 auto;text-align:left}
+header a{color:var(--brand);text-decoration:none;font-weight:600;margin-right:12px}
+.main-wrapper{max-width:1100px;margin:0 auto;padding:24px}
+.hero{
+  background-color:var(--muted);
+  background-image:url('../assets/images/hero-unsplash.jpg');
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  padding:64px 20px;
+  text-align:left;
+}
+.hero h1{font-size:2.4rem;margin:0 0 8px}
+.hero p{margin:0 0 16px;max-width:720px}
+.cta{display:inline-block;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+section{padding:36px 20px;border-bottom:1px solid #f0f2f7}
+section h2{margin-top:0;color:var(--brand)}
+.stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+.stat{background:var(--accent);padding:12px;border-radius:8px;min-width:180px}
+.stat .num{font-size:1.4rem;font-weight:700}
+.bullets{margin-top:12px}
+.bullets li{margin-bottom:8px}
+#insights .timeline{padding-left:18px}
+.timeline-item{margin-bottom:12px}
+footer{padding:20px;text-align:center;color:#666}
+@media (max-width:600px){
+  .hero{padding:40px 16px}
+  .hero h1{font-size:1.6rem}
+  .stat{min-width:140px}
+}
